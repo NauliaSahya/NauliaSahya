@@ -1,5 +1,34 @@
-# 💫 About Me:
-### Hello, I'm Naulia! 👋<br><br>**Biomedical Engineering Student at Institut Teknologi Sepuluh Nopember (ITS) with a specialization in Medical Informatics.**<br><br>---<br><br>### 🔬 About Me<br><br>As a biomedical engineering student, I have a strong passion for **combining medical science with information technology**. I focus on developing software solutions to analyze biological data, improve diagnostics, and support medical research. I believe technology plays a significant role in advancing healthcare, and I am enthusiastic to be a part of that journey.<br><br>---<br><br>### 💻 Featured Projects<br><br>Here are some of my featured projects that showcase my skills and experience in medical informatics and software development:<br><br>**1. HRVRespSignalECG**<br>- **Description:** This project is an implementation and analysis of physiological signals, specifically **Electrocardiogram (ECG)** and **respiratory signals**, using non-stationary signal processing techniques like **Discrete Wavelet Transform (DWT)** and **Filter Banks**. The main objective is to extract crucial information such as **Heart Rate Variability (HRV)** and respiratory rate, demonstrating the effectiveness of wavelet methods in analyzing signals with time-varying characteristics.<br>- **Languages:** Python<br><br>**2. MLPMnist**<br>- **Description:** This project implements an **Artificial Neural Network (ANN)**, specifically a **Multi-Layer Perceptron (MLP)**, for handwritten digit recognition using the **MNIST dataset**. The core focus is on building an efficient and effective model capable of understanding non-linear patterns in images, showcasing my deep understanding of neural network architectures and their application in **pattern recognition**.<br>- **Languages:** Python<br><br>**3. rekam-medis-web**<br>- **Description:** A web application development project for a medical record system. This project involves database design and user interface creation, showcasing my skills in web development and database management. **Please note: This project is currently in progress.**<br>- **Languages:** PHP, SQL, HTML, CSS<br><br>---<br><br>### 🌐 Let's Connect<br><br>Feel free to connect and collaborate!<br><br>* **LinkedIn:** www.linkedin.com/in/nauliaa<br><br>---<br><br>**Feel free to explore my repositories. Thank you for visiting!**
+### Hello, I'm Naulia! 👋
+
+**Biomedical Engineering Student** at **Institut Teknologi Sepuluh Nopember (ITS)** with a specialization in **Medical Informatics**.
+
+---
+
+### 🔬 About Me
+
+As a biomedical engineering student, I have a strong passion for combining **medical science** with **information technology**. I focus on developing software solutions to help **analyze biological data**, improve diagnostics, and support medical research. I believe technology plays a significant role in advancing healthcare, and I'm enthusiastic to be a part of that journey.
+
+---
+
+### 💻 Featured Projects
+
+Here are some of my key projects that showcase my skills and experience in medical informatics and software development:
+
+#### 1. HRVRespSignalECG
+- **Description:** This project is an implementation and analysis of physiological signals, specifically **Electrocardiogram (ECG)** and **respiratory signals**, using non-stationary signal processing techniques like **Discrete Wavelet Transform (DWT)**. The main goal is to extract crucial information such as **Heart Rate Variability (HRV)**.
+- **Languages:** Python
+
+#### 2. MLPMnist
+- **Description:** This project implements an **Artificial Neural Network (ANN)**, specifically a **Multi-Layer Perceptron (MLP)**, for handwritten digit recognition using the **MNIST dataset**. The core focus is on building an effective model capable of understanding non-linear patterns in images.
+- **Languages:** Python
+
+#### 3. rekam-medis-web
+- **Description:** A web application development project for a **medical record system**. This project involves database design and user interface creation. **Note: This project is currently in progress.**
+- **Languages:** PHP, SQL, HTML, CSS
+
+---
+
+**Thank you for visiting!**
 
 
 ## 🌐 Socials:
